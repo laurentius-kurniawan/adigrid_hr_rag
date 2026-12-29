@@ -16,7 +16,7 @@ pypdf
 # Testing
 pytest
 httpx
-```[cite: 2, 3, 5, 6]
+
 
 ---
 
