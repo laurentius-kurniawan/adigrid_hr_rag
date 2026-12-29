@@ -1,0 +1,65 @@
+{
+  "EMP-101": {
+    "annual_entitlement_days": 25,
+    "accrued_days": 22.0,
+    "used_days": 10.0,
+    "remaining_days": 12.0,
+    "sick_days_remaining": 8.0,
+    "carryover_policy": "Indefinite (NSW NES)",
+    "pending_requests": []
+  },
+  "EMP-102": {
+    "annual_entitlement_days": 20,
+    "accrued_days": 18.0,
+    "used_days": 16.5,
+    "remaining_days": 1.5,
+    "sick_days_remaining": 6.0,
+    "carryover_policy": "5-day cap",
+    "pending_requests": []
+  },
+  "EMP-103": {
+    "annual_entitlement_days": 12,
+    "accrued_days": 10.0,
+    "used_days": 2.0,
+    "remaining_days": 8.0,
+    "sick_days_remaining": 6.0,
+    "carryover_policy": "5-day cap",
+    "pending_requests": []
+  },
+  "EMP-104": {
+    "annual_entitlement_days": 0,
+    "accrued_days": 0.0,
+    "used_days": 0.0,
+    "remaining_days": 0.0,
+    "sick_days_remaining": 0.0,
+    "carryover_policy": "Not Eligible",
+    "pending_requests": []
+  },
+  "EMP-201": {
+    "annual_entitlement_days": 25,
+    "accrued_days": 25.0,
+    "used_days": 12.0,
+    "remaining_days": 13.0,
+    "sick_days_remaining": 10.0,
+    "carryover_policy": "Indefinite (NSW NES)",
+    "pending_requests": []
+  },
+  "EMP-202": {
+    "annual_entitlement_days": 25,
+    "accrued_days": 25.0,
+    "used_days": 15.0,
+    "remaining_days": 10.0,
+    "sick_days_remaining": 9.0,
+    "carryover_policy": "5-day cap",
+    "pending_requests": []
+  },
+  "EMP-203": {
+    "annual_entitlement_days": 25,
+    "accrued_days": 25.0,
+    "used_days": 8.0,
+    "remaining_days": 17.0,
+    "sick_days_remaining": 10.0,
+    "carryover_policy": "5-day cap",
+    "pending_requests": []
+  }
+}

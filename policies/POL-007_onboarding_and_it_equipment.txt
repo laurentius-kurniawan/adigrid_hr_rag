@@ -1,0 +1,20 @@
+POL-007: Onboarding Checklist and IT Equipment Standards
+Company: AdiGrid Technologies
+Document ID: POL-007
+Version: 2.1
+Effective Date: January 1, 2026
+Owner: IT Operations & People Operations
+Applies To: All new hires, hiring managers, and departing employees
+
+SECTION 1. PRE-START AND FIRST 30 DAYS ONBOARDING CHECKLIST
+- Day -10: People Operations sends welcome email, HR Portal invite, and hardware selection form (MacBook Pro or Lenovo ThinkPad).
+- Day -7: IT Operations ships standard laptop, USB-C hub, charger, and welcome kit via tracked courier.
+- Day 1: New hire completes Okta SSO and MFA setup (1Password Business), signs POL-004 (Data Security), submits payroll/direct deposit details (and Australian TFN + Super Choice form if NSW-based).
+- Day 3: Complete mandatory compliance trainings: Security Awareness, Anti-Harassment & Respectful Workplace (POL-006), and AI Acceptable Use (POL-004).
+- Week 1: Direct manager assigns an onboarding buddy and establishes written 30/60/90-day role expectations.
+- Day 30: Benefits enrollment deadline (if eligible on Day 1) and New Hire Home Office Stipend ($750 USD equiv.) claim window opens (must claim within first 90 days).
+
+SECTION 2. HARDWARE LIFECYCLE AND OFFBOARDING RETURNS
+- Standard laptop refresh cycle is 36 months from initial deployment date.
+- Broken or malfunctioning equipment must be reported to it-support@adigrid.example for warranty repair or loaner issuance.
+- Upon termination or resignation, all AdiGrid-owned hardware (laptop, charger, monitor, security keys) must be returned within 10 business days using the prepaid shipping label provided by IT.

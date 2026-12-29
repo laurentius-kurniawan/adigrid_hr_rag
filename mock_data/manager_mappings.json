@@ -1,0 +1,24 @@
+{
+  "EMP-201": {
+    "manager_name": "Elena Rostova",
+    "department": "Engineering",
+    "direct_reports": [
+      "EMP-101",
+      "EMP-104"
+    ]
+  },
+  "EMP-202": {
+    "manager_name": "Jordan Blake",
+    "department": "Operations",
+    "direct_reports": [
+      "EMP-102"
+    ]
+  },
+  "EMP-203": {
+    "manager_name": "Sofia Martinez",
+    "department": "Marketing",
+    "direct_reports": [
+      "EMP-103"
+    ]
+  }
+}

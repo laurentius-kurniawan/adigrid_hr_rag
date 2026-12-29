@@ -1,0 +1,57 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  test:
+    name: Build, Import & MCP Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Verify app and MCP server imports
+        env:
+          OPENAI_API_KEY: "ci-test-placeholder-key"
+        run: |
+          python -c "import app; from mcp_server.server import mcp; print('Imports OK')"
+
+      - name: Run automated startup and MCP tool-discovery tests
+        env:
+          OPENAI_API_KEY: "ci-test-placeholder-key"
+        run: |
+          python -m pytest tests/test_app_and_mcp.py -v
+
+  deploy:
+    name: Trigger Deployment
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Trigger Render Deploy Hook (if configured)
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$RENDER_DEPLOY_HOOK_URL" ]; then
+            curl -fsS -X POST "$RENDER_DEPLOY_HOOK_URL"
+            echo "Deployment triggered successfully."
+          else
+            echo "RENDER_DEPLOY_HOOK_URL secret not set; skipping deploy hook."
+          fi

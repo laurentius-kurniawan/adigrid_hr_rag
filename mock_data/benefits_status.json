@@ -1,0 +1,58 @@
+{
+  "EMP-101": {
+    "medical_plan": "AU Medicare + Private Allowance",
+    "dental_vision": "Private Allowance",
+    "superannuation_guarantee_pct": 12,
+    "hsa_eligible": false,
+    "wellness_stipend_active": true,
+    "eap_enrolled": true
+  },
+  "EMP-102": {
+    "medical_plan": "HDHP + HSA",
+    "dental_vision": "Enrolled",
+    "retirement_match_pct": 4,
+    "hsa_eligible": true,
+    "wellness_stipend_active": true,
+    "open_enrollment_window": "November 1\u201330"
+  },
+  "EMP-103": {
+    "medical_plan": "Not Eligible (Part-Time)",
+    "dental_vision": "Not Eligible",
+    "retirement_match_pct": 4,
+    "hsa_eligible": false,
+    "wellness_stipend_active": false,
+    "eap_enrolled": true
+  },
+  "EMP-104": {
+    "medical_plan": "Not Eligible (Contractor)",
+    "dental_vision": "Not Eligible",
+    "retirement_match_pct": 0,
+    "hsa_eligible": false,
+    "wellness_stipend_active": false,
+    "eap_enrolled": false
+  },
+  "EMP-201": {
+    "medical_plan": "AU Medicare + Private Allowance",
+    "dental_vision": "Private Allowance",
+    "superannuation_guarantee_pct": 12,
+    "hsa_eligible": false,
+    "wellness_stipend_active": true,
+    "eap_enrolled": true
+  },
+  "EMP-202": {
+    "medical_plan": "Silver PPO",
+    "dental_vision": "Enrolled",
+    "retirement_match_pct": 4,
+    "hsa_eligible": false,
+    "wellness_stipend_active": true,
+    "open_enrollment_window": "November 1\u201330"
+  },
+  "EMP-203": {
+    "medical_plan": "Gold PPO",
+    "dental_vision": "Enrolled",
+    "retirement_match_pct": 4,
+    "hsa_eligible": false,
+    "wellness_stipend_active": true,
+    "open_enrollment_window": "November 1\u201330"
+  }
+}

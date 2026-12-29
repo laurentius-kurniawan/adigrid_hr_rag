@@ -1,0 +1,45 @@
+POL-008: NSW, Australia HR Policy Addendum
+Company: AdiGrid Technologies
+Document ID: POL-008
+Version: 2.1
+Effective Date: January 1, 2026
+Owner: People Operations & Legal (APAC)
+Applies To: All employees based in New South Wales (NSW), Australia (e.g., EMP-101, EMP-201)
+
+SECTION 1. PURPOSE AND GOVERNING LAW
+This addendum supplements and overrides AdiGrid Technologies' global HR policies (POL-001 through POL-007) for employees working in New South Wales (NSW), Australia. Where any conflict exists between a global policy and Australian federal or NSW state law, this addendum and applicable statutory minimums govern:
+- Fair Work Act 2009 (Cth) and National Employment Standards (NES)
+- Long Service Leave Act 1955 (NSW)
+- Superannuation Guarantee (Administration) Act 1992 (Cth)
+- Work Health and Safety Act 2011 (NSW)
+- Sex Discrimination Act 1984 (Cth) — Positive Duty
+
+SECTION 2. LEAVE ENTITLEMENTS (OVERRIDES POL-001)
+- Annual Leave: Full-time employees receive a statutory minimum of 4 weeks (20 days) paid annual leave per year (AdiGrid L4+ staff receive 25 days). Annual leave accumulates indefinitely and does NOT expire or forfeit on December 31.
+- Personal/Carer's Leave: 10 paid days per year for full-time employees (pro-rated for part-time), accumulating year to year without expiry.
+- Long Service Leave (NSW): Under the Long Service Leave Act 1955 (NSW), eligible employees are entitled to 2 months (8.67 weeks) of paid leave after 10 years of continuous service with AdiGrid, with pro-rata entitlements available after 5 years of continuous service in specified termination circumstances (e.g., resignation due to illness, incapacity, or domestic necessity, or termination not for serious misconduct).
+- Compassionate Leave: 2 paid days per permissible occasion under the NES (AdiGrid provides up to 5 paid days for immediate family under POL-001).
+- Family and Domestic Violence Leave: 10 paid days per year under the NES for all employees (including casuals), non-accumulating.
+
+SECTION 3. RIGHT TO DISCONNECT (SUPPLEMENTS POL-002)
+- Pursuant to the Fair Work Act 2009 (Cth), Australian employees have a statutory right to refuse to monitor, read, or respond to work-related contact (or attempted contact) from their employer or a third party outside their agreed working hours, unless the refusal is unreasonable.
+
+SECTION 4. SUPERANNUATION GUARANTEE (OVERRIDES POL-005)
+- AdiGrid contributes 12% of Ordinary Time Earnings (OTE) directly into each eligible employee's nominated Australian superannuation fund (or default MySuper fund if no choice form is provided).
+
+SECTION 5. WORKPLACE SAFETY AND POSITIVE DUTY (SUPPLEMENTS POL-006)
+- AdiGrid maintains a proactive Positive Duty under the Sex Discrimination Act 1984 (Cth) and WHS Act 2011 (NSW) to eliminate, as far as reasonably practicable, sexual harassment, sex-based discrimination, and psychosocial hazards in the workplace.
+
+SECTION 6. 2026 NSW PUBLIC HOLIDAY SCHEDULE
+Standard NSW public holidays observed by the Sydney hub in 2026 (plus 2 AdiGrid floating holidays):
+- New Year's Day (Thu, Jan 1, 2026)
+- Australia Day (Mon, Jan 26, 2026)
+- Good Friday (Fri, Apr 3, 2026)
+- Easter Saturday (Sat, Apr 4, 2026)
+- Easter Sunday (Sun, Apr 5, 2026)
+- Easter Monday (Mon, Apr 6, 2026)
+- Anzac Day (Sat, Apr 25, 2026)
+- King's Birthday (Mon, Jun 8, 2026)
+- Labour Day NSW (Mon, Oct 5, 2026)
+- Christmas Day (Fri, Dec 25, 2026)
+- Boxing Day (Sat, Dec 26, 2026) / Additional Day (Mon, Dec 28, 2026)
