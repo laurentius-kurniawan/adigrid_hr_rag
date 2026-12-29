@@ -16,18 +16,3 @@ pypdf
 # Testing
 pytest
 httpx
-
-
----
-
-### Step 3: Create the Automated Tests (`tests\test_app_and_mcp.py`)
-This test file satisfies the CI/CD rubric requirements by verifying:
-1. **App startup & health check:** `GET /health` returns `200 OK` and reports `status: "ok"`[cite: 1, 4].
-2. **MCP tool discovery:** All 6 registered MCP tools are discovered dynamically[cite: 1, 2].
-3. **MCP tool call:** Invoking `lookup_employee_profile("EMP-101")` returns the expected synthetic profile[cite: 1, 2].
-4. **Input validation:** `POST /chat` rejects an empty query with `400 Bad Request`[cite: 4].
-
-Create the file:
-
-```powershell
-New-Item -ItemType File tests\test_app_and_mcp.py -Force
