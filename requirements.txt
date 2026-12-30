@@ -1,3 +1,5 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
 # Web app & API
 fastapi
 uvicorn
@@ -8,7 +10,8 @@ python-dotenv
 mcp>=2
 openai
 
-# RAG pipeline & embeddings
+# RAG pipeline & embeddings (CPU-only PyTorch to fit Render 512Mi free tier)
+torch
 chromadb
 sentence-transformers
 pypdf
