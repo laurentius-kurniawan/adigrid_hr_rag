@@ -220,27 +220,28 @@ class HRAgentOrchestrator:
             }
 
         except Exception as exc:
-            err_text = "".join(
-                traceback.format_exception(type(exc), exc, exc.__traceback__)
+            error_body = getattr(exc, "body", None)
+            print(f"ORCHESTRATOR ERROR BODY: {error_body}", flush=True)
+            print(
+                f"ORCHESTRATOR ERROR: {traceback.format_exc()}",
+                flush=True,
             )
-            print("ORCHESTRATOR ERROR:", err_text, flush=True)
             trace.append(
                 {
                     "step": 0,
                     "tool": "mcp_client",
-                    "arguments": {},
                     "status": "error",
-                    "output": err_text,
+                    "output": f"{exc} | body={error_body}",
                 }
             )
             return {
                 "answer": (
                     "The HR assistant is temporarily unable to reach the MCP tool server. "
-                    "Please check that mcp_server/server.py runs cleanly and try again."
+                    "Please check that `mcp_server/server.py` runs cleanly and try again."
                 ),
-                "citations": [],
-                "snippets": [],
-                "tool_trace": trace,
+                "trace": trace,
+                "tools_discovered": [],
+                "steps": 0,
             }
 
 
