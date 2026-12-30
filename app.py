@@ -27,7 +27,14 @@ app = FastAPI(
 if STATIC_DIR.exists():
     app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 
-orchestrator = HRAgentOrchestrator()
+orchestrator = None
+
+
+def _get_orchestrator() -> HRAgentOrchestrator:
+    global orchestrator
+    if orchestrator is None:
+        orchestrator = HRAgentOrchestrator()
+    return orchestrator
 
 
 class ChatRequest(BaseModel):
@@ -111,7 +118,7 @@ async def chat_endpoint(req: ChatRequest):
     if not query:
         raise HTTPException(status_code=400, detail="Query cannot be empty.")
 
-    result = await orchestrator.run(query)
+    result = await _get_orchestrator().run(query)
     answer = result.get("answer", "")
     trace = result.get("trace", [])
     citations, snippets = _extract_citations_and_snippets(answer, trace)
