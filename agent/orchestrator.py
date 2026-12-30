@@ -220,16 +220,17 @@ class HRAgentOrchestrator:
             }
 
         except Exception as exc:
+            err_text = "".join(
+                traceback.format_exception(type(exc), exc, exc.__traceback__)
+            )
+            print("ORCHESTRATOR ERROR:", err_text, flush=True)
             trace.append(
                 {
                     "step": 0,
                     "tool": "mcp_client",
                     "arguments": {},
                     "status": "error",
-                    "output": "".join(
-                        traceback.format_exception(
-                            type(exc), exc, exc.__traceback__)
-                    ),
+                    "output": err_text,
                 }
             )
             return {
