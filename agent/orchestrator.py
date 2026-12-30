@@ -92,7 +92,7 @@ class HRAgentOrchestrator:
         api_key = os.getenv("OPENAI_API_KEY")
         base_url = os.getenv("OPENAI_BASE_URL")
         self.model = os.getenv("OPENAI_MODEL", "openrouter/free")
-        self.max_steps = int(os.getenv("AGENT_MAX_STEPS", "6"))
+        self.max_steps = int(os.getenv("AGENT_MAX_STEPS", "10"))
         self.client = (
             OpenAI(api_key=api_key, base_url=base_url)
             if base_url
@@ -178,3 +178,83 @@ class HRAgentOrchestrator:
                     except Exception as tool_exc:
                         output_str = f"ERROR executing {tool_name}: {tool_exc}"
                         status = "error"
+
+                    trace.append(
+                        {
+                            "step": step,
+                            "tool": tool_name,
+                            "arguments": tool_args,
+                            "status": status,
+                            "output": output_str[:1200],
+                        }
+                    )
+
+                    messages.append(
+                        {
+                            "role": "tool",
+                            "tool_call_id": tc.id,
+                            "content": output_str,
+                        }
+                    )
+            else:
+                final_answer = (
+                    "I reached the maximum number of tool-calling steps before finishing. "
+                    "Please try narrowing your question."
+                )
+
+            # Merge any inline POL-xxx citations mentioned in the final answer
+            for c in _extract_citations(final_answer):
+                if c not in citations:
+                    citations.append(c)
+
+            return {
+                "answer": final_answer,
+                "citations": citations,
+                "snippets": snippets[:8],
+                "tool_trace": trace,
+            }
+
+        except Exception as exc:
+            trace.append(
+                {
+                    "step": 0,
+                    "tool": "mcp_client",
+                    "arguments": {},
+                    "status": "error",
+                    "output": "".join(
+                        traceback.format_exception(
+                            type(exc), exc, exc.__traceback__)
+                    ),
+                }
+            )
+            return {
+                "answer": (
+                    "The HR assistant is temporarily unable to reach the MCP tool server. "
+                    "Please check that mcp_server/server.py runs cleanly and try again."
+                ),
+                "citations": [],
+                "snippets": [],
+                "tool_trace": trace,
+            }
+
+
+async def _main() -> None:
+    orchestrator = HRAgentOrchestrator()
+    demo_query = (
+        "Can employee EMP-101 take 3 days of PTO next week? "
+        "Please check their balance, any NSW policy rules, and let me know what approval is needed."
+    )
+    result = await orchestrator.run(demo_query)
+    print("=== ANSWER ===")
+    print(result["answer"])
+    print("\n=== TOOL TRACE ===")
+    for entry in result["tool_trace"]:
+        print(
+            f"[Step {entry['step']}] {entry['tool']}({entry['arguments']}) -> {entry['status']}"
+        )
+        if entry["status"] == "error":
+            print(entry["output"])
+
+
+if __name__ == "__main__":
+    asyncio.run(_main())
