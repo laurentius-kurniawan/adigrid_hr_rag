@@ -208,15 +208,13 @@ class HRAgentOrchestrator:
                     citations.append(c)
 
             return {
-                "answer": (
-                    "The HR assistant is temporarily unable to reach the MCP tool server. "
-                    "Please check that mcp_server/server.py runs cleanly and try again."
-                ),
-                "citations": [],
-                "snippets": [],
+                "answer": final_answer,
+                "citations": citations,
+                "snippets": snippets[:8],
                 "trace": trace,
-                "tools_discovered": [],
-                "steps": 0,
+                "tool_trace": trace,
+                "tools_discovered": [t.name for t in mcp_tools],
+                "steps": step,
             }
 
         except Exception as exc:
